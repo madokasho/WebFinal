@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="letterParent" class="scene active">
+        <div class="container">
+            <p class="type">Today is my first day working at the factory ▾ </p>
+        </div>
+        <img id="letter" src="images/letter.png">
+    </div>
+
+    <div id="mossParent" class="scene" data-goal="5">
+        <div class="container">
+            <p class="type">My first task is to collect moss ▾ </p>
+        </div>
+        <img id="magnifyingGlass" src="images/magnifyingGlass.png">
+        <div id="mossField"></div>
+        <img id="mossfloor" src="images/mossfloor.png">
+        <p class="count"> Moss Found:
+            <span id="counter">0</span>
+        </p>
+    </div>
+
+    <div id="shredderParent" class="scene" data-goal="3">
+        <div class="container">
+            <p class="type">I was asked to shred some paper ▾ </p>
+        </div>
+        <div id="paperStack"></div>
+        <img id="shredder" src="images/shredder.png">
+    </div>
+
+    <div id="exploreParent" class="scene">
+        <div class="container">
+            <p class="type">Today I explored the factory. 
+                It's so big they say they have everything here except for a graveyard. ▾ </p>
+        </div>
+        <img id="town" src="images/factoryTown.png">
+    </div>
+
+    <div id="proofReadParent" class="scene">
+        <div class="container">
+            <p class="type">Today I was asked to copy these documents ▾ </p>
+        </div>
+        <img id="paperCheck" src="images/paperCheck.png">
+        <p id="original">Should a librarian above the dog grease the moon shark?</p>
+        <input id="proofInput" type="text" autocomplete="off" spellcheck="false">
+    </div>
+
+    <div id="forestParent" class="scene">
+        <div class="container">
+            <p class="type">I got a new task today! It's to create a green house for the factory. ▾ </p>
+        </div>
+        <img id="forest" src="images/woods.png">
+    </div>
+
+    <div id="endScene" class="scene">
+        <div id="endText"></div>
+    </div>
+
+    <div id="vignette"></div>
+    
+    <div id="timerBar"></div>
+
+    <script src="myscript.js"></script>
+</body>
+</html>
+
